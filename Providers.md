@@ -2,7 +2,7 @@ A provider is a Coffig component type responsible for providing tree nodes that 
 
 # Programmatic registration
 
-To register a provider programmatically, you create an instance of the provider and add it as a parameter to the `withProvider()` Coffig builder method:
+To register a provider programmatically, you create an instance of the provider and add it as a parameter to the `withProviders()` Coffig builder method:
 
 ```java
 Coffig.builder()
