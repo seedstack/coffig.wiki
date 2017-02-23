@@ -8,6 +8,6 @@
 # Evaluators
 
 * [Overview](evaluators)
-* [Macros](macro-evaluator)
-* [Function calls](function-evaluator)
+* [Macros](macros-evaluator)
+* [Function calls](functions-evaluator)
 
