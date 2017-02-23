@@ -17,3 +17,21 @@ You can also register a mapper automatically by adding its fully qualified class
 ```plain
 org.myorg.myapp.MyMapper
 ```
+
+# Mapping rules
+
+The following mapping rules apply:
+
+* **Fields are mapped by name** from configuration nodes. 
+* **When a setter is present for the field, it is used** instead of direct field access.
+* **When a configuration node is missing for a field, the field is left untouched**. This can be used to specify default values. 
+* If an `@Config` annotation is specified on the mapped class, it is used as the default path prefix. 
+
+# Generics
+
+The mapping takes into account the full type of the field, **including generics**. As such it is possible to properly
+map complex types like:
+ 
+* `List<URL>`,
+* `Class<? extends SomeInterface>`,
+* or even `Optional<Map<String, List<SomeEnum>>>`.
