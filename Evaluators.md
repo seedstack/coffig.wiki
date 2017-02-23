@@ -2,7 +2,7 @@ An evaluator is a Coffig component type responsible for evaluating value node co
 
 # Programmatic registration
 
-To register an evaluator programmatically, you create an instance of the evaluator and add it as a parameter to the `withEvaluator()` Coffig builder method:
+To register an evaluator programmatically, you create an instance of the evaluator and add it as a parameter to the `withEvaluators()` Coffig builder method:
 
 ```java
 Coffig.builder()
