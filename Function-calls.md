@@ -24,8 +24,8 @@ symbols: [ '!', '.', '?' ]
 message: $greet('World', symbols, 0)
 ```  
 
-The `greet` function is implemented as a method annotated with {{< java "org.seedstack.coffig.spi.ConfigFunction" "@" >}}
-in a class implementing {{< java "org.seedstack.coffig.spi.ConfigFunctionHolder" >}}:
+The `greet` function is implemented as a method annotated with `@org.seedstack.coffig.spi.ConfigFunction`
+in a class implementing `org.seedstack.coffig.spi.ConfigFunctionHolder`:
 
 ```java
 package org.seedstack.samples.config;
@@ -60,11 +60,6 @@ containing:
 ```plain
 org.seedstack.samples.config.GreetFunctionHolder
 ```
-
-{{% callout warning %}}
-The holder is not injectable because it is possible for configuration functions to be called before the injector is ready.
-You must implement your functions in a way that doesn't rely on injection.
-{{% /callout %}}
 
 # Evaluation
 
