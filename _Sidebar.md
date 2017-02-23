@@ -1,4 +1,4 @@
 # Evaluators
 
-* [Macros](macro)
-* [Function calls)(function-calls)
+* [Macros](macros)
+* [Function calls](function-calls)
