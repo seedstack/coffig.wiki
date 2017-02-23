@@ -13,3 +13,7 @@
 * [Macros](macros-evaluator)
 * [Function calls](functions-evaluator)
 
+# Mappers
+
+* [Overview](mappers)
+* [Built-in mappers](built-in-mappers)
